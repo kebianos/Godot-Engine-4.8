@@ -1,3 +1,0 @@
-#!/bin/bash
-rm -rf /opt/godot
-exit 0
