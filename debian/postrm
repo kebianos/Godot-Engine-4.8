@@ -1,3 +1,7 @@
 #!/bin/bash
-rm -rf /opt/godot
-exit 0
+
+case "$1" in
+	remove|purge)
+	rm -rf /opt/godot
+	rm -rf /usr/share/applications/godot.desktop
+	exit 0

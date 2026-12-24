@@ -1,0 +1,26 @@
+godot-engine-dotnet (4.8-3) stable; urgency=medium
+
+    * Arreglo de postint
+    * Arreglo con el postinst de el desktop
+    * Arreglo de postrm
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 02:46:00 -0500
+
+godot-engine-dotnet (4.8-2) stable; urgency=medium
+
+    * postrm actualizado
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 21 Dec 2026 10:43:00 -0500
+
+godot-engine-dotnet (4.8-1) stable; urgency=medium
+
+    * postinst corregido
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 21 Dec 2026 10:33:00 -0500
+
+godot-engine-dotnet (4.8) stable; urgency=low
+
+    * Vercion Inicial
+    * Descarga de contenido por wget
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 21 Dec 2026 10:01:00 -0500

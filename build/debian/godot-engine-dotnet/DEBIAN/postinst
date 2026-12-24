@@ -1,0 +1,45 @@
+#!/bin/bash
+#Scritp v2.0
+
+
+#Crea la carpeta porsi no existe
+mkdir -p /opt/godot
+
+#Descargar godot
+if ! wget -O /opt/godot/godot.zip "https://downloads.godotengine.org/?version=4.8&flavor=stable&slug=mono_linux_x86_64.zip&platform=linux.64"; then
+    echo "Error al descargar. Codigo de error: wget:1"
+    echo "El link ha cambiado o es inaccesible"
+    exit 1
+else
+    echo "Descarga con exito"
+fi
+#Descomprimir el zip
+if ! unzip -o /opt/godot/godot.zip -d /opt/godot/; then
+    echo "Error al descomprimir. Codigo de erro: unzip:1" >&2
+    echo "Compruebe que el .zip se haya descargado correctamente"
+    exit 1
+else
+    echo "Descomprimido con exito"
+fi
+
+#Comprueva el ejecutable y lo guarda en una variable para el desktop
+godot=$(ls /opt/godot/Godot*/ | grep -i ".x86_64")
+echo "Generando .desktop"
+
+#Genera el desktop
+cat > /usr/share/applications/godot.desktop << GOD
+[Desktop Entry]
+Version=4.8
+Type=Application
+Name=Godot Engine
+GenericName=Game Engine
+Comment=Create 2D and 3D games
+Exec=/opt/godot/${godot}.x86_64
+Icon=/opt/godot/godot.svg
+Terminal=false
+Categories=Development;IDE;
+StartupNotify=true
+GOD
+echo ".desktop creado correctamente"
+echo "Instalacion terminada"
+exit 0

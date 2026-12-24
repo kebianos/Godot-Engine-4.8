@@ -1,0 +1,49 @@
+ dpkg-buildpackage -us -uc -ui -b
+dpkg-buildpackage: información: paquete fuente godot-engine-dotnet
+dpkg-buildpackage: información: versión de las fuentes 4.8-3
+dpkg-buildpackage: información: distribución de las fuentes stable
+dpkg-buildpackage: información: fuentes modificadas por Daniel <danny.mg302@gmail.com>
+ dpkg-source --before-build .
+dpkg-buildpackage: información: arquitectura del sistema amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/godot-engine-dotnet/
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: construyendo el paquete `godot-engine-dotnet' en `../godot-engine-dotnet_4.8-3_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../godot-engine-dotnet_4.8-3_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../godot-engine-dotnet_4.8-3_amd64.changes
+dpkg-genchanges: información: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
+Now running lintian godot-engine-dotnet_4.8-3_amd64.changes ...
+E: godot-engine-dotnet: dir-or-file-in-opt [opt/godot/]
+E: godot-engine-dotnet: dir-or-file-in-opt [opt/godot/logo.svg]
+E: godot-engine-dotnet: extended-description-is-empty
+E: godot-engine-dotnet: maintainer-shell-script-fails-syntax-check [postrm]
+E: godot-engine-dotnet: md5sums-lists-nonexistent-file usr/share/doc/godot/LICENSE.txt\r [md5sums]
+W: godot-engine-dotnet: desktop-command-not-in-package opt/godot/Godot_v4.8-stable_mono_linux.x86_64 [usr/share/applications/godot.desktop]
+W: godot-engine-dotnet: file-missing-in-md5sums usr/share/doc/godot/LICENSE.txt [md5sums]
+W: godot-engine-dotnet: file-name-ends-in-whitespace [usr/share/doc/godot/LICENSE.txt?]
+W: godot-engine-dotnet: maintainer-script-ignores-errors [postinst]
+W: godot-engine-dotnet: maintainer-script-ignores-errors [postrm]
+W: godot-engine-dotnet: unknown-section development
+Finished running lintian.
