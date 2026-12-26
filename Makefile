@@ -1,23 +1,15 @@
-.PHONY: build clean build-clean install simualted
+all: deb
 
-build:
+deb: clean
 	mkdir -p build
-	cp -r debian usr opt build/
-	cd build && debuild -us -uc -b
+	cp -r debian godot.desktop data/. logo.svg LICENSE.txt COPYRIGHT.txt build
+	cd build && debuild -b -us -uc -Zxz -z9 -j$$(nproc)
 
 clean:
-	rm -rf build *.build* *.changes *.deb
+	rm -rf *.deb *.changes *.changesinfo *.build build
 
-build-clean:
-	rm -rf build *.build* *.changes *.deb
-	mkdir -p build
-	cp -r debian etc usr build/
-	cd build && debuild -us -uc -b
+purge: clean
+	rm -rf build
 
-install:
-	make build
-	sudo apt install ./kebianos*.deb -y
+.PHONY: all clean deb
 
-simulated: 
-	make build
-	apt install -s ./*.deb

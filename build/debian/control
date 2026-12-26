@@ -1,5 +1,5 @@
 Source: godot-engine-dotnet
-Section: development
+Section: devel
 Priority: optional
 Maintainer: Daniel Magon <danny.mg302@gmail.com>
 Build-Depends: debhelper-compat (= 13)
@@ -9,6 +9,7 @@ Homepage: https://github.com/kebianos/Godot-Engine-4.8
 
 
 Package: godot-engine-dotnet
-Architecture: all
-Depends: ${misc:Depends}, dotnet-sdk-10.0
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}, dotnet-sdk-10.0
 Description: Tu motor de juegos gratuito y de código abierto.
+ Crea juegos con Godot Engine y usa C# con su framework .Net

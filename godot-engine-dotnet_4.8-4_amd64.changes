@@ -1,0 +1,25 @@
+Format: 1.8
+Date: Sat, 26 Dec 2026 02:34:00 -0500
+Source: godot-engine-dotnet
+Binary: godot-engine-dotnet
+Architecture: amd64
+Version: 4.8-4
+Distribution: stable
+Urgency: low
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Changed-By: Daniel Magon <danny.mg302@gmail.com>
+Description:
+ godot-engine-dotnet - Tu motor de juegos gratuito y de código abierto.
+Changes:
+ godot-engine-dotnet (4.8-4) stable; urgency=low
+ .
+     * Cambio en el empaquetado
+Checksums-Sha1:
+ 4719525042e8bd1d0792dc5e6ca51c76fba84a2b 5008 godot-engine-dotnet_4.8-4_amd64.buildinfo
+ 5cbe5204801e928cc7e225c7435fe7bbef741507 80188000 godot-engine-dotnet_4.8-4_amd64.deb
+Checksums-Sha256:
+ c2daed4f3ceb09323a8eb5716a42fb352c746dc21959c14e19a3778c63b4f61f 5008 godot-engine-dotnet_4.8-4_amd64.buildinfo
+ 685a3794f96c46da2f545057975e6017124a3fc2c68d3a0fc1928123eaddaf67 80188000 godot-engine-dotnet_4.8-4_amd64.deb
+Files:
+ 205046f7b40b71038cdcc79f52ddc64c 5008 devel optional godot-engine-dotnet_4.8-4_amd64.buildinfo
+ c9a1d4da36de77a5b5a76fe6118f7a67 80188000 devel optional godot-engine-dotnet_4.8-4_amd64.deb

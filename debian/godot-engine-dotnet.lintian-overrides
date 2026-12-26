@@ -1,0 +1,4 @@
+godot-engine-dotnet: embedded-library freetype [usr/lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64]
+godot-engine-dotnet: embedded-library libjpeg [usr/lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64]
+godot-engine-dotnet: embedded-library libjsoncpp [usr/lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64]
+godot-engine-dotnet: embedded-library libtheora [usr/lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64]

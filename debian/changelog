@@ -1,3 +1,9 @@
+godot-engine-dotnet (4.8-4) stable; urgency=low
+
+    * Cambio en el empaquetado
+
+ -- Daniel Magon <danny.mg302@gmail.com>  Sat, 26 Dec 2026 02:34:00 -0500
+
 godot-engine-dotnet (4.8-3) stable; urgency=medium
 
     * Arreglo de postint

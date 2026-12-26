@@ -1,4 +1,26 @@
 #!/usr/bin/make -f
-
 %:
 	dh $@
+
+override_dh_auto_install:
+	install -Dm644 logo.svg debian/godot-engine-dotnet/usr/share/icons/hicolor/scalable/apps/godot.svg
+	install -Dm644 LICENSE.txt debian/godot-engine-dotnet/usr/share/doc/godot-engine-dotnet/LICENSE
+	install -Dm644 COPYRIGHT.txt debian/godot-engine-dotnet/usr/share/doc/godot-engine-dotnet/COPYRIGHT.txt
+	install -d debian/godot-engine-dotnet/usr/lib/godot-engine-dotnet/
+	cp -r godot/. debian/godot-engine-dotnet/usr/lib/godot-engine-dotnet/
+	find debian/godot-engine-dotnet -name '*.dll' -exec chmod 644 {} +
+	install -d debian/godot-engine-dotnet/usr/bin
+	ln -sf ../lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64 debian/godot-engine-dotnet/usr/bin/godot
+	install -Dm644 debian/godot.1 debian/godot-engine-dotnet/usr/share/man/man1/godot.1
+
+override_dh_auto_configure:
+	true
+
+override_dh_auto_build:
+	true
+
+override_dh_auto_test:
+	true
+
+override_dh_strip:
+	true

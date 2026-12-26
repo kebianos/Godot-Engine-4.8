@@ -1,0 +1,75 @@
+ dpkg-buildpackage -us -uc -ui -b -Zxz -z9 -j4
+dpkg-buildpackage: información: paquete fuente godot-engine-dotnet
+dpkg-buildpackage: información: versión de las fuentes 4.8-4
+dpkg-buildpackage: información: distribución de las fuentes stable
+dpkg-buildpackage: información: fuentes modificadas por Daniel Magon <danny.mg302@gmail.com>
+ dpkg-source -Zxz -z9 --before-build .
+dpkg-buildpackage: información: arquitectura del sistema amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   debian/rules override_dh_auto_configure
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+   debian/rules override_dh_auto_build
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+   debian/rules override_dh_auto_test
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+install -Dm644 logo.svg debian/godot-engine-dotnet/usr/share/icons/hicolor/scalable/apps/godot.svg
+install -Dm644 LICENSE.txt debian/godot-engine-dotnet/usr/share/doc/godot-engine-dotnet/LICENSE
+install -Dm644 COPYRIGHT.txt debian/godot-engine-dotnet/usr/share/doc/godot-engine-dotnet/COPYRIGHT.txt
+install -d debian/godot-engine-dotnet/usr/lib/godot-engine-dotnet/
+cp -r godot/. debian/godot-engine-dotnet/usr/lib/godot-engine-dotnet/
+find debian/godot-engine-dotnet -name '*.dll' -exec chmod 644 {} +
+install -d debian/godot-engine-dotnet/usr/bin
+ln -sf ../lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64 debian/godot-engine-dotnet/usr/bin/godot
+install -Dm644 debian/godot.1 debian/godot-engine-dotnet/usr/share/man/man1/godot.1
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+   dh_installdocs
+   dh_installchangelogs
+   dh_installman
+   dh_lintian
+   dh_icons
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_dwz -a
+dwz: debian/godot-engine-dotnet/usr/lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64: .debug_info section not present
+   debian/rules override_dh_strip
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+true
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/Godot-Engine-4.8/build'
+   dh_makeshlibs -a
+   dh_shlibdeps -a
+dpkg-shlibdeps: aviso: redirecciones implicadas - puede que la salida sea incorrecta
+ diversion by libc6 from: /lib64/ld-linux-x86-64.so.2
+dpkg-shlibdeps: aviso: redirecciones implicadas - puede que la salida sea incorrecta
+ diversion by libc6 to: /lib64/ld-linux-x86-64.so.2.usr-is-merged
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: construyendo el paquete `godot-engine-dotnet' en `../godot-engine-dotnet_4.8-4_amd64.deb'.
+ dpkg-genbuildinfo --build=binary -O../godot-engine-dotnet_4.8-4_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../godot-engine-dotnet_4.8-4_amd64.changes
+dpkg-genchanges: información: binary-only upload (no source code included)
+ dpkg-source -Zxz -z9 --after-build .
+dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
+Now running lintian godot-engine-dotnet_4.8-4_amd64.changes ...
+Finished running lintian.
