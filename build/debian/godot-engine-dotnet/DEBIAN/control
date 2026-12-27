@@ -1,8 +1,8 @@
 Package: godot-engine-dotnet
-Version: 4.8-4
+Version: 4.8-5
 Architecture: amd64
 Maintainer: Daniel Magon <danny.mg302@gmail.com>
-Installed-Size: 221374
+Installed-Size: 221376
 Depends: libc6 (>= 2.34), dotnet-sdk-10.0
 Section: devel
 Priority: optional

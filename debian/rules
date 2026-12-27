@@ -10,8 +10,8 @@ override_dh_auto_install:
 	cp -r godot/. debian/godot-engine-dotnet/usr/lib/godot-engine-dotnet/
 	find debian/godot-engine-dotnet -name '*.dll' -exec chmod 644 {} +
 	install -d debian/godot-engine-dotnet/usr/bin
-	ln -sf ../lib/godot-engine-dotnet/Godot_v4.8-stable_mono_linux.x86_64 debian/godot-engine-dotnet/usr/bin/godot
 	install -Dm644 debian/godot.1 debian/godot-engine-dotnet/usr/share/man/man1/godot.1
+	install -Dm644 godot.desktop debian/godot-engine-dotnet/usr/share/applications/godot.desktop
 
 override_dh_auto_configure:
 	true
