@@ -1,10 +1,18 @@
 [Desktop Entry]
-Type=Application
-Name=Godot Engine
-GenericName=Game Engine
+Categories=Development;IDE;
+Comment[es_MX]=Create 2D and 3D games
 Comment=Create 2D and 3D games
 Exec=godot
+GenericName[es_MX]=Game Engine
+GenericName=Game Engine
 Icon=godot
-Terminal=false
-Categories=Development;IDE;
+MimeType=
+Name[es_MX]=Godot Engine
+Name=Godot Engine
+Path=
 StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
