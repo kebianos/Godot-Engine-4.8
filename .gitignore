@@ -1,3 +1,7 @@
 data/*
 build/*
 deb/*
+*.deb
+*.changes 
+*.buildinfo 
+*.build
