@@ -1,0 +1,11 @@
+Package: godot-engine-dotnet
+Version: 4.8-9
+Architecture: amd64
+Maintainer: Danny <danny.mg302@gmail.com>
+Installed-Size: 221340
+Depends: libc6 (>= 2.34), dotnet-sdk-10.0
+Section: devel
+Priority: optional
+Homepage: https://godotengine.org/
+Description: Motor de videojuegos Godot Engine con soporte para .Net
+ Su motor de videojuegos preferido de codigo abierto para computadoras x64 con soporte para .Net

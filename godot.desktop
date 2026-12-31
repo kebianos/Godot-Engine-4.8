@@ -2,7 +2,7 @@
 Categories=Development;IDE;
 Comment[es_MX]=Create 2D and 3D games
 Comment=Create 2D and 3D games
-Exec=godot
+Exec=godot-dotnet
 GenericName[es_MX]=Game Engine
 GenericName=Game Engine
 Icon=godot

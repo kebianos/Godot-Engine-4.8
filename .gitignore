@@ -1,7 +1,3 @@
-data/*
-build/*
-deb/*
-*.deb
-*.changes 
-*.buildinfo 
-*.build
+GodotSharp/*
+Godot*
+debian/godot-engine-dotnet-4.8/*

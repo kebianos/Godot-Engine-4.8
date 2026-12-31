@@ -1,15 +1,20 @@
 Source: godot-engine-dotnet
 Section: devel
 Priority: optional
-Maintainer: Daniel Magon <danny.mg302@gmail.com>
-Build-Depends: debhelper-compat (= 13)
-Standards-Version: 4.7.0
+Maintainer: Danny <danny.mg302@gmail.com>
 Rules-Requires-Root: no
-Homepage: https://github.com/kebianos/Godot-Engine-4.8
-
+Build-Depends:
+ debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Homepage: https://godotengine.org/
+#Vcs-Browser: https://salsa.debian.org/debian/godot-engine-dotnet-4.8
+#Vcs-Git: https://salsa.debian.org/debian/godot-engine-dotnet-4.8.git
 
 Package: godot-engine-dotnet
 Architecture: amd64
-Depends: ${shlibs:Depends}, ${misc:Depends}, dotnet-sdk-10.0
-Description: Tu motor de juegos gratuito y de código abierto.
- Crea juegos con Godot Engine y usa C# con su framework .Net
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+ dotnet-sdk-10.0
+Description: Motor de videojuegos Godot Engine con soporte para .Net
+ Su motor de videojuegos preferido de codigo abierto para computadoras x64 con soporte para .Net
